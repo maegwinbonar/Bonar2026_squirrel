@@ -12,11 +12,11 @@ This repository was made for reproducibility purposes, the full script for each 
 
 Description of the scripts in order of execution:
 
-- **WGS raw data processing** - Raw data processing and SNP genotyping for lcWGS samples
-- **Population demography** - Relatedness, admixture, PCA, and demographic models
-- **Genetic differentiation** - Population differentiation between habitats and morphs across the lcWGS, and at the Mc1R- indel locus
-- **Signatures of selective sweeps** - Identify selective sweeps using ancestral recombination graphs (ARG)
-- **Estimating selection coefficients against Mc1R-𝚫24** - Forward simulation models (individual-based and population model)
+- **1. WGS raw data processing** - Raw data processing and SNP genotyping for lcWGS samples
+- **2. Population demography** - Relatedness, admixture, PCA, and demographic models
+- **3. Genetic differentiation** - Population differentiation between habitats and morphs across the lcWGS, and at the Mc1R- indel locus
+- **4. Signatures of selective sweeps** - Identify selective sweeps using ancestral recombination graphs (ARG)
+- **5. Estimating selection coefficients against Mc1R-𝚫24** - Forward simulation models (individual-based and population model)
 
 
 ## Contact
